@@ -122,5 +122,7 @@
       "url": "https://www.abc.es/archivo/periodicos/abc-madrid-19400112-2.html"
     }
   ],
-  "birthDate": "1896-09-25"
+  "birthDate": "1896-09-25",
+  "sameAs": ["https://www.wikidata.org/wiki/Q142353306"],
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis%20Santa%20Mar%C3%ADa%20Recuero%20(1896-1940).png"
 }
