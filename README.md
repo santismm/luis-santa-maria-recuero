@@ -1,6 +1,6 @@
 # Luis Santamaría Recuero, médico cirujano en Soria
 
-> **Actualización 01-12-2026 — identificación confirmada por la familia.** La familia confirma que es **Luis Santa María Recuero** y aporta un cuadro genealógico familiar que da: nacimiento el 25-09-1896, muerte el 11-01-1940 (coincide con la esquela de ABC), matrimonio el 15-10-1925 con Juana Gómez Hornos (22-11-1903 a 15-07-1963), y padres Luis (1860-1921) y María (1872-1959), ella hija de Francisco (1829-1896), en la columna de Benito Recuero Molina. El cuadro es un documento privado: vale para confirmar la identidad y orientar la búsqueda en el registro civil, no como referencia en Wikidata o Wikipedia. La grafía familiar es «Santa María», separado. El lugar de nacimiento sigue sin constar. La afirmación sobre el sistema de retribución médica sigue sin ninguna fuente.
+> **Identificación:** *El Avisador Numantino* (10-05-1939) nombra juntos a «el doctor don Luis Santa María Recuero y doña Juana Gómez de Santa María», y la esquela de ABC (12-01-1940) nombra a su viuda, Juana Gómez Hornos. La fecha de nacimiento no consta en ninguna fuente publicada.
 
 Fuentes públicas sobre **Luis Santamaría Recuero** (también escrito «Luis Santa María»), médico cirujano que ejerció en Soria en el primer tercio del siglo XX y falleció el 11 de enero de 1940.
 
@@ -75,10 +75,10 @@ Todas las fuentes, con su cita, están en [fuentes.csv](fuentes.csv).
 
 ## Imágenes
 
-Procedentes de un cuadro genealógico de la familia (documento privado, fotografiado y cedido por un descendiente). No es una fuente publicada: se incluye como retrato y como origen de las fechas de nacimiento y matrimonio.
+Procedentes de un cuadro genealógico de la familia (documento privado, fotografiado y cedido por un descendiente). No es una fuente publicada: se incluye como retrato.
 
 | Imagen | Qué muestra |
 |---|---|
-| [imagenes/luis-santa-maria-recuero.png](imagenes/luis-santa-maria-recuero.png) | Retrato de Luis Santa María Recuero (1896-1940) |
+| [imagenes/luis-santa-maria-recuero.png](imagenes/luis-santa-maria-recuero.png) | Retrato de Luis Santa María Recuero (fallecido en 1940) |
 | [imagenes/juana-gomez-hornos.png](imagenes/juana-gomez-hornos.png) | Retrato de Juana Gómez Hornos (1903-1963), su esposa |
 | [imagenes/cuadro-genealogico-santa-maria-gomez.png](imagenes/cuadro-genealogico-santa-maria-gomez.png) | Cuadro genealógico completo de las familias Santa María, Recuero, Gómez y Hornos |
