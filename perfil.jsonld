@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Luis Santa María Recuero",
+  "alternateName": [
+    "Luis Santa María",
+    "Luis Santamaría",
+    "Luis Santamaría Recuero"
+  ],
+  "givenName": "Luis",
+  "familyName": "Santa María Recuero",
+  "gender": "https://schema.org/Male",
+  "description": "Médico cirujano español que ejerció en Soria en el primer tercio del siglo XX. Médico civil de los hospitales de Soria, asimilado a capitán médico en 1937-1938. Falleció en accidente de automóvil el 11 de enero de 1940.",
+  "disambiguatingDescription": "Las fuentes lo nombran con el segundo apellido Recuero. Gómez Hornos es el apellido de su viuda, no el suyo. No confundir con José, Ramón o Francisco Santa María Recuero ni con otros Luis Santamaría.",
+  "honorificPrefix": "Dr.",
+  "jobTitle": "Médico cirujano",
+  "hasOccupation": [
+    {
+      "@type": "Occupation",
+      "name": "Médico",
+      "sameAs": "https://www.wikidata.org/wiki/Q39631"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Cirujano",
+      "sameAs": "https://www.wikidata.org/wiki/Q774306"
+    }
+  ],
+  "workLocation": {
+    "@type": "City",
+    "name": "Soria",
+    "sameAs": "https://www.wikidata.org/wiki/Q12155"
+  },
+  "deathDate": "1940-01-11",
+  "nationality": {
+    "@type": "Country",
+    "name": "España",
+    "sameAs": "https://www.wikidata.org/wiki/Q29"
+  },
+  "spouse": {
+    "@type": "Person",
+    "name": "Juana Gómez Hornos",
+    "birthDate": "1903-11-22",
+    "deathDate": "1963-07-15"
+  },
+  "parent": {
+    "@type": "Person",
+    "name": "María Recuero"
+  },
+  "colleague": [
+    {
+      "@type": "Person",
+      "name": "Juan Antonio Gaya Tovar",
+      "sameAs": "https://www.wikidata.org/wiki/Q14626845"
+    },
+    {
+      "@type": "Person",
+      "name": "Mariano Iñiguez Ortiz"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@type": "PublicationIssue",
+      "name": "Soria Salud n.º 31. La medicina en Soria en el siglo XX a través de sus médicos y sanitarios (III)",
+      "editor": {
+        "@type": "Person",
+        "name": "Juan Manuel Ruiz Liso"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fundación Científica Caja Rural de Soria"
+      },
+      "datePublished": "2021",
+      "pagination": "41",
+      "url": "https://fundacioncajarural.net/assets/docs/soriasalud/31.pdf"
+    },
+    {
+      "@type": "Book",
+      "name": "Historia epidemiológica de Soria 1900-2010. El mañana del ayer",
+      "author": {
+        "@type": "Person",
+        "name": "Juan Manuel Ruiz Liso"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fundación Científica Caja Rural de Soria"
+      },
+      "datePublished": "2011",
+      "pagination": "265",
+      "url": "https://fundacioncajarural.net/assets/docs/publicaciones/historia.pdf"
+    },
+    {
+      "@type": "Legislation",
+      "name": "Orden de 17 de abril de 1937. Asimilaciones de médicos civiles (División de Soria)",
+      "legislationIdentifier": "BOE-A-1937-3710",
+      "datePublished": "1937-04-19",
+      "url": "https://www.boe.es/datos/pdfs/BOE/1937/181/A01027-01027.pdf"
+    },
+    {
+      "@type": "Legislation",
+      "name": "Orden de 10 de mayo de 1937. Destinos de Sanidad Militar",
+      "legislationIdentifier": "BOE-A-1937-4593",
+      "datePublished": "1937-05-12",
+      "url": "https://www.boe.es/datos/pdfs/BOE/1937/204/A01393-01393.pdf"
+    },
+    {
+      "@type": "Legislation",
+      "name": "Orden de 1 de septiembre de 1938. Cese en la asimilación de Capitán Médico del médico civil D. Luis Santa María Recuero",
+      "legislationIdentifier": "BOE-A-1938-10310",
+      "datePublished": "1938-09-06",
+      "url": "https://www.boe.es/datos/pdfs/BOE/1938/068/A01112-01112.pdf"
+    },
+    {
+      "@type": "NewsArticle",
+      "name": "Esquela de don Luis Santamaría Recuero, Doctor en Medicina",
+      "publisher": {
+        "@type": "Organization",
+        "name": "ABC"
+      },
+      "datePublished": "1940-01-12",
+      "pagination": "2",
+      "url": "https://www.abc.es/archivo/periodicos/abc-madrid-19400112-2.html"
+    }
+  ],
+  "birthDate": "1896-09-25"
+}
