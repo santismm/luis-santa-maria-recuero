@@ -62,6 +62,17 @@ Las fuentes forman tres grupos que no se citan entre sí: la historiografía mé
 
 «Gómez Hornos» es el apellido de su viuda, no su segundo apellido.
 
+## Lo que añade la prensa de Soria (Biblioteca Virtual de Prensa Histórica)
+
+- Llegó a Soria en el verano de 1930, desde el Hospital General de Madrid; colegiado n.º 258.
+- Clínica en Numancia, 41 (1930-1932) y en Caballeros, 27 (desde 1932), anunciada en *La Voz de Soria* en 1933.
+- Presidente de la agrupación de Soria del Partido Republicano Radical Socialista en 1931.
+- Tesorero del Colegio de Médicos de Soria desde 1933. Ese año publicó en *Numancia Sanitaria* «Los honorarios médicos en accidentes del trabajo» y defendió la ponencia que llevó al Colegio a aprobar una tarifa mínima; en 1935 formó parte de la ponencia sobre el Seguro de Enfermedad.
+- En la Guerra Civil dirigió el Hospital del Sagrado Corazón y el de la Cruz Roja de Soria; Medalla de Plata de la Cruz Roja (1937).
+- Murió el 11 de enero de 1940 en el Hospital de Guadalajara, tras un choque con un camión el día 7.
+
+Todas las fuentes, con su cita, están en [fuentes.csv](fuentes.csv).
+
 ## Imágenes
 
 Procedentes de un cuadro genealógico de la familia (documento privado, fotografiado y cedido por un descendiente). No es una fuente publicada: se incluye como retrato y como origen de las fechas de nacimiento y matrimonio.
