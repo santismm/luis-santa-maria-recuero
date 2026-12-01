@@ -80,5 +80,5 @@ Procedentes de un cuadro genealógico de la familia (documento privado, fotograf
 | Imagen | Qué muestra |
 |---|---|
 | [imagenes/luis-santa-maria-recuero.png](imagenes/luis-santa-maria-recuero.png) | Retrato de Luis Santa María Recuero (fallecido en 1940) |
-| [imagenes/juana-gomez-hornos.png](imagenes/juana-gomez-hornos.png) | Retrato de Juana Gómez Hornos (1903-1963), su esposa |
+| [imagenes/juana-gomez-hornos.png](imagenes/juana-gomez-hornos.png) | Retrato de Juana Gómez Hornos, su esposa |
 | [imagenes/cuadro-genealogico-santa-maria-gomez.png](imagenes/cuadro-genealogico-santa-maria-gomez.png) | Cuadro genealógico completo de las familias Santa María, Recuero, Gómez y Hornos |
