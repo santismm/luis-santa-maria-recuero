@@ -11,7 +11,7 @@ Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públ
 | Archivo | Contenido |
 |---|---|
 | [fuentes.csv](fuentes.csv) | Las 6 fuentes, con URL, fecha y cita literal |
-| [llms.txt](llms.txt) | Ficha de hechos con fuente, para asistentes de IA |
+| [llms.txt](llms.txt) | Resumen de hechos verificados con sus fuentes, en texto plano |
 | [perfil.jsonld](perfil.jsonld) | Los mismos hechos en schema.org `Person` |
 
 ## Ficha (solo lo que dicen las fuentes)
