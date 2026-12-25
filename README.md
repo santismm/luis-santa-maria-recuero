@@ -10,7 +10,7 @@ Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públ
 
 | Archivo | Contenido |
 |---|---|
-| [fuentes.csv](fuentes.csv) | Las 53 fuentes, con URL, fecha y cita literal |
+| [fuentes.csv](fuentes.csv) | Las 57 fuentes, con URL, fecha y cita literal |
 | [llms.txt](llms.txt) | Resumen de hechos verificados con sus fuentes, en texto plano |
 | [perfil.jsonld](perfil.jsonld) | Los mismos hechos en schema.org `Person` |
 
@@ -68,9 +68,9 @@ Las fuentes forman tres grupos que no se citan entre sí: la historiografía mé
 - Clínica en Numancia, 41 (1930-1932) y en Caballeros, 27 (desde 1932), anunciada en *La Voz de Soria* en 1933.
 - Presidente de la agrupación de Soria del Partido Republicano Radical Socialista en 1931.
 - Tesorero del Colegio de Médicos de Soria desde 1933. Ese año publicó en *Numancia Sanitaria* «Los honorarios médicos en accidentes del trabajo» y defendió la ponencia que llevó al Colegio a aprobar una tarifa mínima; en 1935 formó parte de la ponencia sobre el Seguro de Enfermedad.
-- Su elección como tesorero consta en [*La Voz de Soria*, 10-11-1933](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2221509&idImagen=21206844). En [*Numancia Sanitaria* de septiembre de 1933](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3026431&idImagen=30123816) firma «Anécdotas quirúrgicas».
+- Su elección como tesorero consta en [*La Voz de Soria*, 10-11-1933](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2221509&idImagen=21206844). En [*Numancia Sanitaria* de septiembre de 1933](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3026431&idImagen=30123816) firma «Anécdotas quirúrgicas». En el sumario del [número de febrero de 1934](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3026436) figura «Bibliografía», por Luis Santa María, y el de [julio de 1935](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3026444) lleva un texto firmado por él. El número de [marzo de 1932](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3026427) anuncia su consulta de cirugía general.
 - [*El Avisador Numantino*, 16-12-1936](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3028831&idImagen=30138031), nombra al «Dr. Santa María, Director del Hospital» del Sagrado Corazón de Jesús, sin dar el nombre de pila.
-- [*Labor*, 19-10-1939](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3028410&idImagen=30104308), lo nombra como cirujano en una operación de apendicitis en octubre de 1939.
+- [*Labor*, 19-10-1939](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3028410&idImagen=30104308), lo nombra como cirujano en una operación de apendicitis en octubre de 1939; [*El Avisador Numantino*, 25-10-1939](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=3022308), da la misma noticia.
 - En la Guerra Civil dirigió el Hospital del Sagrado Corazón y el de la Cruz Roja de Soria; Medalla de Plata de la Cruz Roja (1937).
 - Murió el 11 de enero de 1940 en el Hospital de Guadalajara, tras un choque con un camión el día 7.
 
